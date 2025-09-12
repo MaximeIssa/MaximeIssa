@@ -5,7 +5,7 @@ I recently graduated with a Bachelor's degree in Computer Science (Application D
 
 * 🌍  I'm based in Belgium
 * ✉️  You can contact me at [maximeissa@gmail.com](mailto:maximeissa@gmail.com)
-* 🚀  I'm currently working on [Cardle.io](http://cardle.io)
+* 🚀  I'm currently working on [Cardle.me](http://cardle.me)
 * 💬  Ask me about I am specialized in Java and Spring and I enjoy problem-solving, exploring data structures, and building efficient solutions
 
 <p align="left">
